@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+#image {
+    width: 400px;
+    height: 300px;
+    line-height: 300px; /* Căn giữa văn bản theo chiều dọc */
+    text-align: center;
+    border: 2px solid #ccc;
+    background-color: #eee;
+    margin: 20px auto;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #555;
+    /* Thiết lập background ban đầu là url('') như yêu cầu */
+    background-image: url(''); 
+    background-size: cover;
+    background-position: center;
+}
+
+.preview {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #999;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.preview:focus, .preview:hover {
+    border-color: #333;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}

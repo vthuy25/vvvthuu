@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Image Gallery</h1>
+    </header>
+
+    <main>
+        <div id="image">
+            Di chuột qua hình ảnh bên dưới để hiển thị tại đây
+        </div>
+        
+        <div id="image-gallery">
+            <img class="preview"
+                 alt="Con mèo dễ thương đang ngủ"
+                 src="https://via.placeholder.com/100x100/ADD8E6/000000?text=Cat"
+                 tabindex="0"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 aria-label="Con mèo dễ thương đang ngủ. Nhấn Enter để xem ảnh lớn hơn."
+            >
+
+            <img class="preview"
+                 alt="Một ly cà phê buổi sáng"
+                 src="https://via.placeholder.com/100x100/F08080/000000?text=Coffee"
+                 tabindex="0"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 aria-label="Một ly cà phê buổi sáng. Nhấn Enter để xem ảnh lớn hơn."
+            >
+
+            <img class="preview"
+                 alt="Núi tuyết hùng vĩ"
+                 src="https://via.placeholder.com/100x100/90EE90/000000?text=Mountain"
+                 tabindex="0"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 aria-label="Núi tuyết hùng vĩ. Nhấn Enter để xem ảnh lớn hơn."
+            >
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
